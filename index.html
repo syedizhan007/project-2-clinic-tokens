@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Clinic Tokens</title></head>
+<body>
+  <h1>Clinic Tokens</h1>
+
+  <section>
+    <h2>Book Token</h2>
+    <label>Name: <input type="text" id="name" placeholder="Patient name"></label><br>
+    <label>Phone: <input type="text" id="phone" placeholder="Phone number"></label><br>
+    <button id="book">Book</button>
+  </section>
+
+  <section>
+    <h2>Cancel Token</h2>
+    <label>Token: <input type="number" id="cancel-token" placeholder="Token number"></label>
+    <button id="cancel">Cancel</button>
+  </section>
+
+  <section>
+    <h2>Call Next</h2>
+    <button id="call-next">Call Next</button>
+  </section>
+
+  <section>
+    <h2>Tokens</h2>
+    <ul id="token-list"></ul>
+  </section>
+
+  <p id="status"></p>
+
+  <script src="logic.js"></script>
+  <script src="ui.js"></script>
+</body>
+</html>
